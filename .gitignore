@@ -1,0 +1,8 @@
+.pio
+.vscode/.browse.c_cpp.db*
+.vscode/ipch
+*.o
+*.elf
+*.bin
+*.hex
+*.uf2
