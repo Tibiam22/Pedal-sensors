@@ -1,0 +1,11 @@
+[ 22352][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 24358][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 26364][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 28370][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 30376][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[HOST] UTC command epoch_s=1791682618 send_lateness_ms=1.806
+[ 32382][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 34388][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 36394][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 38400][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 40406][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263

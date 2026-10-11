@@ -366,7 +366,7 @@ while recording were rejected without invalidating calibration, and a short
 tap stopped that dry run after 14.414 s. The pre-calibration short tap was not
 captured on this firmware; the user explicitly chose to move to microSD.
 
-## Checkpoint 7 — microSD CSV logging (build PASS, physical gate PENDING)
+## Checkpoint 7 — microSD CSV logging (first serial session/CSV structure PASS, timing/restart PENDING)
 
 The photographed reader is a small blue 3.3 V-only SPI module, marked `3V3`,
 `CS`, `MOSI`, `CLK`, `MISO`, `GND`; its visible back has no regulator. The exact
@@ -423,3 +423,88 @@ warning logs enabled, separate SD mount/card-type messages, and an 8-second
 startup pause to allow native-USB monitor reconnection. This diagnostic image
 has **not yet been uploaded or physically tested**. Keep C7 physical gate
 pending until SD READY, CSV write/readback, and motion validation are shown.
+
+### October 5 SD recovery — isolated physical test PASS
+
+The user rebuilt the SD wiring and reported five consecutive
+`[SD-ONLY] PASS step=none` messages at uptimes 18345–22345 ms, SPI 400000 Hz.
+The diagnostic reached successful mount, unique probe-file creation, write,
+close, reopen, exact contents verification and cleanup. These messages repeat
+the latched startup result, not a continuous read/write endurance test.
+
+Reported wiring: black 3V3 to 3V3, red GND to GND, white CS to GPIO33,
+green MOSI to MO/GPIO35, blue CLK to SCK/GPIO36, yellow MISO to MI/GPIO37.
+The hardware rebuild resolved the observed failure; individual wire, joint,
+socket or module responsibility remains unconfirmed.
+
+Checkpoint 7 remains pending until the normal `um_feathers3` recording build
+passes calibration/start/movement/stop, creates two distinct intact files,
+survives restart without overwriting them, and the retrieved CSV is inspected.
+See `docs/race-readiness-2026-10-11.md` for the remaining per-unit race gates.
+
+### October 5 full recording attempt — session creation FAIL
+
+The next supplied log establishes simultaneous SD READY and IMU STREAMING,
+successful long-press calibration and READY state. The first recording short
+press then fails CSV creation and enters ERROR, invalidating calibration.
+No recording start or successful stop is captured. Later rejected calibration
+is caused by that latched SD error.
+
+The logger's open-to-fdopen stream conversion has a verified incompatibility
+with installed Newlib/ESP-IDF 4.4.7 FAT VFS (F_GETFL requires unsupported
+fcntl). Replaced it with checked descriptor write/fsync/close; startup also
+tests the recording creation path. Both affected firmware builds pass.
+Physical recording and retrieved CSV evidence remain required.
+
+### October 5 corrected firmware — first recording serial gate PASS
+
+The supplied upload log confirms SUCCESS. Startup mount and the corrected
+exclusive open/write/sync/close/reopen/exact readback probe pass. Initial IMU
+accelerometer report setup fails, but two startup reset/reconfiguration events
+recover all three reports before successful neutral calibration.
+
+One short press starts `/S000002.CSV`; subsequent heartbeats show rising rows,
+IMU STREAMING, calibration VALID and SD READY. A short press stops it with
+`rows=459 elapsed_ms=15294`, returning RECORDING to READY without reported
+write, sync, close, stale-stream or reset failure during the session. The
+button-session average is about 30 rows/s; actual sample intervals/gaps still
+require CSV inspection. No claim of 50 or 200 Hz is established.
+
+The first session's serial gate passes. Remaining C7 gates: retrieve and
+inspect the CSV, record a second distinct session preserving the first,
+restart/recalibrate/record without overwriting prior files, and repeat cold
+starts to verify IMU setup recovery. Battery endurance, enclosed movement,
+visible status and UTC/RaceBox alignment are separate race-readiness gates.
+
+### October 5 retrieved CSV — first file structure PASS, timing gate OPEN
+
+On-card `S000001.CSV` is 0 bytes, consistent with the earlier failed stream
+conversion leaving an empty file. Successful recording `S000002.CSV` is
+53830 bytes, one header and 459 complete rows, exactly matching REC STOP.
+The CSV checker passes field structure, finite numeric values, increasing
+timestamps, correct device/session IDs and VALID calibration. Final newline
+is present; pedal-position estimates remain blank by design.
+
+Timestamp span is 15.119203 s, mean 30.29 Hz, median gap 20.177 ms, maximum
+gap 200.020 ms. Twelve gaps exceed 100 ms. Do not mark sampling consistent or
+claim 50/200 Hz; measure logger stalls/report timing before that gate passes.
+Angle range is -44.71 to +0.70 degrees, ending at +0.54 degrees. Quaternion
+norms are approximately one. Multiple successful files, restart preservation
+and the longer movement/battery tests remain pending.
+
+### Next retrieved file — second distinct recording PASS
+
+`S000003.CSV` passes the checker with 622 complete rows, 72554 bytes,
+20.720973 s timestamp span, 29.97 Hz mean rate and 201.075 ms maximum gap.
+It returns to +0.04 degrees after movement. The earlier `S000002.CSV` is
+still present and passes with its original size, row count and timing profile.
+Two distinct successful files are verified. The user confirms S000003 followed
+a full power-off/restart, establishing recovery and new-file creation on that
+cycle. Repeated cold starts and consistent sampling remain open. Latest user
+clarification places the RTC on hand; wiring and firmware integration still
+require verification. Monotonic duration and interval checks do not depend on
+the RTC, whereas absolute UTC does.
+
+Added recording-only write/sync timings, reported once in `[SD] IO` at stop.
+The next physical test should supply that summary, REC STOP and its CSV to
+compare SD operation intervals with sampling gaps. Both firmware builds pass.

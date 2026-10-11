@@ -4,6 +4,8 @@
 #include <Wire.h>
 #include <SparkFun_BNO08x_Arduino_Library.h>
 #include "sd_logger.h"
+#include "sd_pins.h"
+#include "rtc_clock.h"
 
 // LEARNING NOTE:
 // The Arduino framework supplies the hidden `main()` entry point. It calls our
@@ -51,7 +53,16 @@ constexpr int8_t kImuResetPin = 18;
 constexpr uint8_t kImuI2cAddress = 0x4B;
 // The button connects this free FeatherS3[D] GPIO to GND when pressed.
 // INPUT_PULLUP makes a released button read HIGH and a pressed button LOW.
+#ifdef PEDAL_CALIBRATION_BUTTON_PIN
+constexpr int kCalibrationButtonPin = PEDAL_CALIBRATION_BUTTON_PIN;
+#else
 constexpr int kCalibrationButtonPin = 14;
+#endif
+#ifdef PEDAL_RECORD_BUTTON_PIN
+constexpr int kRecordButtonPin = PEDAL_RECORD_BUTTON_PIN;
+static_assert(kRecordButtonPin != kCalibrationButtonPin,
+              "Calibration and record buttons need separate GPIOs");
+#endif
 
 // LEARNING NOTE:
 // `imu` is an object of the BNO08x class. Its `begin()` method will return a
@@ -125,6 +136,13 @@ bool stableButtonPressed = false;
 bool calibrationAttemptedThisPress = false;
 unsigned long lastRawButtonChangeMs = 0;
 unsigned long buttonPressStartMs = 0;
+#ifdef PEDAL_RECORD_BUTTON_PIN
+bool lastRawRecordPressed = false;
+bool stableRecordPressed = false;
+bool recordButtonArmed = false;
+bool recordPressBlocked = false;
+unsigned long lastRawRecordChangeMs = 0;
+#endif
 
 // LEARNING NOTE:
 // A variable stores data inside a program.
@@ -143,9 +161,17 @@ void printStartupBanner() {
   Serial.println("\n==================================================");
   Serial.println("[BOOT] Race Pedal Sensor V1");
   Serial.println("[BOOT] Checkpoint 7: microSD CSV logging test");
-  Serial.println("[BOOT] Hold the shoe still and press GPIO14-to-GND for 2 seconds to calibrate.");
+  Serial.printf("[BOOT] Hold the shoe still and press GPIO%d-to-GND for 2 seconds to calibrate.\n",
+                kCalibrationButtonPin);
   Serial.println("[BOOT] Neutral is invalid until that long press succeeds.");
+#ifdef PEDAL_RECORD_BUTTON_PIN
+  Serial.printf("[BOOT] GPIO%d-to-GND button starts/stops recording on release after calibration.\n",
+                kRecordButtonPin);
+  Serial.printf("[BOOT] GPIO%d is calibration only; release both buttons before recording.\n",
+                kCalibrationButtonPin);
+#else
   Serial.println("[BOOT] Short press starts/stops a microSD session after calibration.");
+#endif
   Serial.println("[BOOT] Axis Y/sign - is provisional for the home sim rig.");
   Serial.println("==================================================");
 }
@@ -186,6 +212,27 @@ void setDeviceState(DeviceState next, const char *reason) {
   Serial.print(" | ");
   Serial.println(reason);
   deviceState = next;
+}
+
+// Each unit keeps its own color; the blink pattern communicates its state.
+// GPIO43 is the exposed TX pad, unused by native USB serial and this project.
+void serviceStatusLed(unsigned long nowMs) {
+#ifdef PEDAL_STATUS_LED_PIN
+  bool lit = false;
+  switch (deviceState) {
+    case DeviceState::READY: lit = true; break;
+    case DeviceState::RECORDING: {
+      // Three 100 ms flashes, separated by 100 ms, then a 1.5 s pause.
+      const unsigned long phase = nowMs % 2000UL;
+      lit = phase < 500UL && phase % 200UL < 100UL;
+      break;
+    }
+    case DeviceState::ERROR: lit = nowMs % 250UL < 125UL; break;
+    case DeviceState::CALIBRATING: lit = nowMs % 2000UL < 150UL; break;
+    default: lit = false; break;
+  }
+  digitalWrite(PEDAL_STATUS_LED_PIN, lit ? HIGH : LOW);
+#endif
 }
 
 bool configureReports() {
@@ -309,6 +356,15 @@ bool allSamplesFresh(unsigned long nowMs) {
 }
 
 void updateDeviceState(unsigned long nowMs) {
+  if (!rtcClockValid()) {
+    if (sdSessionOpen()) {
+      Serial.println("[REC] ABORTED: UTC invalid");
+      stopSdSession();
+    }
+    calibrationValid = false;
+    setDeviceState(DeviceState::ERROR, "UTC invalid; set RTC while stopped");
+    return;
+  }
   if (!sdLoggerHealthy()) {
     if (deviceState == DeviceState::RECORDING) {
       Serial.println("[REC] ABORTED: microSD unavailable or write failed.");
@@ -457,18 +513,80 @@ void pollCalibrationButton(unsigned long nowMs) {
     if (stableButtonPressed) {
       buttonPressStartMs = nowMs;
       calibrationAttemptedThisPress = false;
+#ifdef PEDAL_RECORD_BUTTON_PIN
+      Serial.println("[BUTTON] Calibration pressed; hold 2 seconds while stationary.");
+#else
       Serial.println("[BUTTON] Press detected; hold 2 seconds to calibrate, or release for short press.");
-    } else if (!calibrationAttemptedThisPress) {
-      handleShortPress(nowMs);
+#endif
+    }
+    else {
+#ifdef PEDAL_BUTTON_DIAGNOSTICS
+      Serial.printf("[INPUT] Calibration released: held_ms=%lu attempted=%s\n",
+                    nowMs - buttonPressStartMs,
+                    calibrationAttemptedThisPress ? "yes" : "no");
+#endif
+#ifndef PEDAL_RECORD_BUTTON_PIN
+      if (!calibrationAttemptedThisPress) {
+        handleShortPress(nowMs);
+      }
+#endif
     }
   }
 
   if (stableButtonPressed && !calibrationAttemptedThisPress &&
       nowMs - buttonPressStartMs >= kCalibrationHoldMs) {
     calibrationAttemptedThisPress = true;
+#ifdef PEDAL_BUTTON_DIAGNOSTICS
+    Serial.printf("[INPUT] Calibration threshold reached: held_ms=%lu\n",
+                  nowMs - buttonPressStartMs);
+#endif
     attemptCalibration(nowMs);
   }
 }
+
+#ifdef PEDAL_RECORD_BUTTON_PIN
+void pollRecordButton(unsigned long nowMs) {
+  const bool rawPressed = digitalRead(kRecordButtonPin) == LOW;
+  if (rawPressed != lastRawRecordPressed) {
+    lastRawRecordPressed = rawPressed;
+    lastRawRecordChangeMs = nowMs;
+  }
+
+  // Require a stable release after startup so a held button cannot create a
+  // recording when the device powers up. Each later press toggles on release.
+  if (nowMs - lastRawRecordChangeMs < kButtonDebounceMs) {
+    return;
+  }
+  if (!recordButtonArmed) {
+    stableRecordPressed = rawPressed;
+    if (!rawPressed) {
+      recordButtonArmed = true;
+    }
+    return;
+  }
+
+  // Do not start from overlapping calibration and record gestures. Stopping
+  // an existing recording remains available regardless of the other button.
+  if (stableRecordPressed &&
+      digitalRead(kCalibrationButtonPin) == LOW) {
+    recordPressBlocked = true;
+  }
+  if (rawPressed == stableRecordPressed) {
+    return;
+  }
+  stableRecordPressed = rawPressed;
+  if (stableRecordPressed) {
+    recordPressBlocked = digitalRead(kCalibrationButtonPin) == LOW;
+    Serial.println("[BUTTON] Record pressed; release to start/stop.");
+  } else if (deviceState == DeviceState::RECORDING ||
+             (!recordPressBlocked &&
+              digitalRead(kCalibrationButtonPin) == HIGH)) {
+    handleShortPress(nowMs);
+  } else {
+    Serial.println("[BUTTON] Record ignored; release calibration and try again.");
+  }
+}
+#endif
 
 // LEARNING NOTE:
 // A quaternion describes 3D orientation. The inverse of a unit quaternion is
@@ -589,6 +707,13 @@ void serviceRecording(unsigned long nowMs) {
 
     TelemetryRow row;
     row.timestampUs = rotationSample.lastUpdateUs;
+    row.utcTimestampUs = rtcUtcUs(row.timestampUs);
+#ifdef PEDAL_RTC_ENABLED
+    if (!row.utcTimestampUs) {
+      failRecording("UTC unavailable for sample");
+      return;
+    }
+#endif
     row.accelX = accelSample.x;
     row.accelY = accelSample.y;
     row.accelZ = accelSample.z;
@@ -667,6 +792,13 @@ void setup() {
   // - serial communication
   Serial.begin(115200);
   pinMode(kCalibrationButtonPin, INPUT_PULLUP);
+#ifdef PEDAL_RECORD_BUTTON_PIN
+  pinMode(kRecordButtonPin, INPUT_PULLUP);
+#endif
+#ifdef PEDAL_STATUS_LED_PIN
+  digitalWrite(PEDAL_STATUS_LED_PIN, LOW);
+  pinMode(PEDAL_STATUS_LED_PIN, OUTPUT);
+#endif
 
   // During the SD diagnostic build, native USB needs time to re-enumerate
   // after RESET so the monitor can capture the SD library's startup warnings.
@@ -680,17 +812,49 @@ void setup() {
   printLearningNotes();
 
   Serial.println("[BOOT] Serial ready.");
+#if defined(PEDAL_BUTTON_DIAGNOSTICS) && defined(PEDAL_RECORD_BUTTON_PIN)
+  Serial.printf("[INPUT] Button diagnostics v2: GPIO%d calibration, GPIO%d record; LOW=pressed.\n",
+                kCalibrationButtonPin, kRecordButtonPin);
+#endif
+#ifdef PEDAL_DEVICE_ID
+  Serial.printf("[BOOT] Device ID: %s\n", PEDAL_DEVICE_ID);
+#endif
+#ifdef PEDAL_STATUS_LED_PIN
+  Serial.printf("[LED] GPIO%d: neutral=brief pulse, ready=solid, recording=3 quick flashes every 2s, error=4Hz\n", PEDAL_STATUS_LED_PIN);
+#endif
+#ifndef PEDAL_RTC_ENABLED
+  Serial.println("[TIME] UTC INVALID: RTC disabled; timestamp_us is boot-relative only.");
+#endif
+#ifdef PEDAL_SD_ONLY
+  Serial.println("[BOOT] SD-ONLY diagnostic: IMU and recording disabled.");
+  initializeSdLogger();
+#else
   setDeviceState(DeviceState::INITIALIZING, "starting IMU");
   initializeImu();
+  initializeRtcClock();
   initializeSdLogger();
-  Serial.println("[BOOT] USB-only SD test; LiPo, RTC, and external LED remain disconnected.");
+  Serial.println("[BOOT] RTC/UTC and battery operation require separate validation.");
+#endif
 
   lastHeartbeatMs = millis();
   lastTelemetryPrintMs = lastHeartbeatMs;
   lastRawButtonChangeMs = lastHeartbeatMs;
+#ifdef PEDAL_RECORD_BUTTON_PIN
+  lastRawRecordChangeMs = lastHeartbeatMs;
+#endif
 }
 
 void loop() {
+#ifdef PEDAL_SD_ONLY
+  if (millis() - lastHeartbeatMs >= 1000UL) {
+    lastHeartbeatMs = millis();
+    Serial.printf("[SD-ONLY] %s step=%s uptime_ms=%lu SPI_Hz=%lu\n",
+                  sdLoggerHealthy() ? "PASS" : "FAIL", sdStartupFailureStep(),
+                  static_cast<unsigned long>(millis()),
+                  static_cast<unsigned long>(kSdSpiFrequencyHz));
+  }
+  return;
+#endif
   // LEARNING NOTE:
   // This loop repeats forever while the device is running.
   // We use `millis()` to avoid blocking delays.
@@ -701,10 +865,15 @@ void loop() {
   // - non-blocking timing
   // - millis()
   pollImu();
+  serviceRtcClock(deviceState == DeviceState::RECORDING);
   const unsigned long nowMs = millis();
   updateDeviceState(nowMs);
   pollCalibrationButton(nowMs);
+#ifdef PEDAL_RECORD_BUTTON_PIN
+  pollRecordButton(nowMs);
+#endif
   serviceRecording(nowMs);
+  serviceStatusLed(millis());
 
   if (nowMs - lastTelemetryPrintMs >= kTelemetryPrintIntervalMs) {
     lastTelemetryPrintMs = nowMs;
@@ -734,8 +903,24 @@ void loop() {
     Serial.println(deviceStateName(deviceState));
     Serial.print("[CAL] State: ");
     Serial.println(calibrationValid ? "VALID" : "INVALID");
+#if defined(PEDAL_BUTTON_DIAGNOSTICS) && defined(PEDAL_RECORD_BUTTON_PIN)
+    if (deviceState != DeviceState::RECORDING) {
+      Serial.printf("[INPUT] cal%d=%s record%d=%s cal_stable=%s held_ms=%lu attempted=%s\n",
+                    kCalibrationButtonPin,
+                    digitalRead(kCalibrationButtonPin) == LOW ? "LOW" : "HIGH",
+                    kRecordButtonPin,
+                    digitalRead(kRecordButtonPin) == LOW ? "LOW" : "HIGH",
+                    stableButtonPressed ? "pressed" : "released",
+                    stableButtonPressed ? nowMs - buttonPressStartMs : 0UL,
+                    calibrationAttemptedThisPress ? "yes" : "no");
+    }
+#endif
     Serial.print("[SD] State: ");
     Serial.print(sdLoggerHealthy() ? "READY" : "ERROR");
+    if (!sdLoggerHealthy()) {
+      Serial.print(" | startup_failure_step: ");
+      Serial.print(sdStartupFailureStep());
+    }
     if (sdSessionOpen()) {
       Serial.print(" | file: ");
       Serial.print(sdSessionPath());

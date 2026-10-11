@@ -1,0 +1,3 @@
+# Laptop build tools and bounded USB serial capture.
+platformio==6.2.0
+pyserial==3.5

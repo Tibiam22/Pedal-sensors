@@ -1,0 +1,100 @@
+[IMU] ERROR: BNO086 initialization failed. Check wiring and restart.
+[RTC] DS3231 on shared SDA GPIO8 / SCL GPIO9, address 0x68
+[  9634][E][Wire.cpp:499] requestFrom(): i2cWriteReadNonStop returned Error -1
+[TIME] UTC INVALID: DS3231 not detected at 0x68; check wiring
+[SD] SPI: SCK GPIO36, MISO GPIO37, MOSI GPIO35, CS GPIO33
+[SD] File-transfer SPI frequency: 4000000 Hz (card initialization: 400000 Hz)
+[SD] step=mount BEGIN (format-on-failure disabled)
+[SD] step=mount PASS card_type=3
+[SD] step=probe_create path=/T0001.TXT
+[SD] step=probe_verify PASS (exclusive open/write/sync/close/reopen/exact contents)
+[SD] READY: card size MB=29818
+[BOOT] RTC/UTC and battery operation require separate validation.
+[STATE] INITIALIZING -> ERROR | UTC invalid; set RTC while stopped
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 10709 ms | heartbeat count: 1 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 11709 ms | heartbeat count: 2 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 12709 ms | heartbeat count: 3 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 13709 ms | heartbeat count: 4 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 14709 ms | heartbeat count: 5 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 15709 ms | heartbeat count: 6 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 16709 ms | heartbeat count: 7 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 17709 ms | heartbeat count: 8 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 18709 ms | heartbeat count: 9 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 19709 ms | heartbeat count: 10 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[TIME] UTC INVALID; use UTC <Unix seconds> while stopped
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 20709 ms | heartbeat count: 11 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 21709 ms | heartbeat count: 12 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 22709 ms | heartbeat count: 13 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 23709 ms | heartbeat count: 14 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[

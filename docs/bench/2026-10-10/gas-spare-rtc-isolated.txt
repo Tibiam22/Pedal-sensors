@@ -1,0 +1,7 @@
+[ 14337][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 16343][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 18349][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 20355][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 22361][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 24367][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263
+[ 26373][E][Wire.cpp:513] requestFrom(): i2cRead returned Error 263

@@ -1,0 +1,91 @@
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 135677 ms | heartbeat count: 125 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 136677 ms | heartbeat count: 126 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 137677 ms | heartbeat count: 127 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 138677 ms | heartbeat count: 128 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 139677 ms | heartbeat count: 129 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 140677 ms | heartbeat count: 130 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 141677 ms | heartbeat count: 131 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 142677 ms | heartbeat count: 132 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 143677 ms | heartbeat count: 133 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 144677 ms | heartbeat count: 134 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[TIME] UTC INVALID; use UTC <Unix seconds> while stopped
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 145677 ms | heartbeat count: 135 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 146677 ms | heartbeat count: 136 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 147677 ms | heartbeat count: 137 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 148677 ms | heartbeat count: 138 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 149677 ms | heartbeat count: 139 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION

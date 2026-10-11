@@ -1,0 +1,116 @@
+[
+  {
+    "file": "S000001.CSV",
+    "bytes": 0,
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "verified": true
+  },
+  {
+    "file": "S000002.CSV",
+    "bytes": 53830,
+    "sha256": "F3F97404896F1A1D2F2C53EFF83A3C28B2692E78E70543AA0A1C6B2B129D029E",
+    "verified": true
+  },
+  {
+    "file": "S000003.CSV",
+    "bytes": 72554,
+    "sha256": "6BD7E1A1E9F1DE861932D69B06E57E214B80822876296A16A714BD7A0EF262D8",
+    "verified": true
+  },
+  {
+    "file": "S000004.CSV",
+    "bytes": 98465,
+    "sha256": "E96A947D0759267925A1B1C7340176FD2F3E5862AAE1296099A51A7977F3166F",
+    "verified": true
+  },
+  {
+    "file": "S000005.CSV",
+    "bytes": 127287,
+    "sha256": "A9594C3231533BDE792A2744E287B9A8EF84CD93680E35084AD5B070A535D5EB",
+    "verified": true
+  },
+  {
+    "file": "S000006.CSV",
+    "bytes": 10442,
+    "sha256": "2A786B75BB8A7AF8C5ABAC12F30510A0D767ACE44A8E5090F2EB9C394E0B1ECF",
+    "verified": true
+  },
+  {
+    "file": "S000007.CSV",
+    "bytes": 41216,
+    "sha256": "A2B14C1B015AD236071FC6FB82715184AD657B296323D4D678CC0EE3EBB30A40",
+    "verified": true
+  },
+  {
+    "file": "S000008.CSV",
+    "bytes": 151705,
+    "sha256": "34CE01559DA0091ED24F97D5CDD2F4F4D89B2C7FCB69C784ED95874F777E85D0",
+    "verified": true
+  },
+  {
+    "file": "S000009.CSV",
+    "bytes": 177265,
+    "sha256": "2A1ADDABE2E130D95363CD0EA90F7C4A67CF647CAA5D365870053EB4AA7DE2A8",
+    "verified": true
+  },
+  {
+    "file": "S000010.CSV",
+    "bytes": 29327,
+    "sha256": "A18307492DA97D833F81FBDB921FF72FEACA254DABFD7147027209CCFDA7406B",
+    "verified": true
+  },
+  {
+    "file": "S000011.CSV",
+    "bytes": 458328,
+    "sha256": "C2EFFFE9705280249B97AE4391958FDCE0835643E32660FF40E87797B6D45161",
+    "verified": true
+  },
+  {
+    "file": "S000012.CSV",
+    "bytes": 315976,
+    "sha256": "F8560B46ED4935FB40DE80E194D914CE7206412F9284799A79DAAD62CF89FB7E",
+    "verified": true
+  },
+  {
+    "file": "S000013.CSV",
+    "bytes": 68012,
+    "sha256": "E604514955063F45B7EEA55BE8D79ED0F435245FCCBBDC72FE3598752FE73368",
+    "verified": true
+  },
+  {
+    "file": "S000014.CSV",
+    "bytes": 527101,
+    "sha256": "56F81E0253A26BC035A8407BC50138F94A57B2174052CA09DA406E9F61F8E30A",
+    "verified": true
+  },
+  {
+    "file": "S000015.CSV",
+    "bytes": 34105,
+    "sha256": "4720FA4508CF15D6E79CF663E8B36FFBBC2FF84411E21D868EF321938C3B535E",
+    "verified": true
+  },
+  {
+    "file": "S000016.CSV",
+    "bytes": 232246,
+    "sha256": "75DEF597D5538F3C0C2E5FAC3A9FA089B61D0207B2BE6AAD2C1F261DD50572B2",
+    "verified": true
+  },
+  {
+    "file": "S000017.CSV",
+    "bytes": 298774,
+    "sha256": "CCE356DE6979973865D14A43F934B2C10F69284973D8223C82D6D841BBDC9570",
+    "verified": true
+  },
+  {
+    "file": "S000018.CSV",
+    "bytes": 332080,
+    "sha256": "13F181ECC48F8186BBD787C57BAF5D9BF832C59CDE0DDB72003697A2FCFE9A13",
+    "verified": true
+  },
+  {
+    "file": "S000019.CSV",
+    "bytes": 91066,
+    "sha256": "766C900DCA5BC83C612FCED29EB7073E924B258F9227BE2DC1337347C33778DC",
+    "verified": true
+  }
+]

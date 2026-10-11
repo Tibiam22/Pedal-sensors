@@ -1,0 +1,81 @@
+
+==================================================
+[BOOT] Race Pedal Sensor V1
+[BOOT] Checkpoint 7: microSD CSV logging test
+[BOOT] Hold the shoe still and press GPIO14-to-GND for 2 seconds to calibrate.
+[BOOT] Neutral is invalid until that long press succeeds.
+[BOOT] Short press starts/stops a microSD session after calibration.
+[BOOT] Axis Y/sign - is provisional for the home sim rig.
+==================================================
+[LEARN] C++ concepts in this file:
+[LEARN] - variables, functions, constants, scope, includes
+[LEARN] - Arduino setup()/loop() structure
+[LEARN] - serial output for debugging
+[LEARN] - object methods and a Boolean success/failure result
+[LEARN] - structs and switch branches for sensor report types
+[LEARN] - relative quaternions and axis/sign configuration
+[LEARN] - pull-up button input, debounce, and long-press timing
+[LEARN] - enum-based state machine and guarded short presses
+[LEARN] - SPI, unique CSV files, buffering, and periodic flush
+[BOOT] Serial ready.
+[BOOT] Device ID: GAS_1
+[LED] GPIO43: neutral=brief pulse, ready=solid, recording=3 quick flashes every 2s, error=4Hz
+[STATE] BOOTING -> INITIALIZING | starting IMU
+[IMU] I2C1: SDA GPIO8, SCL GPIO9; INT GPIO17, RST GPIO18
+[IMU] Initializing SparkFun BNO086 at address 0x4B...
+[IMU] ERROR: BNO086 initialization failed. Check wiring and restart.
+[RTC] DS3231 on shared SDA GPIO8 / SCL GPIO9, address 0x68
+[RTC] DETECTED status=0x08 oscillator_stop=NO
+[SD] SPI: SCK GPIO36, MISO GPIO37, MOSI GPIO35, CS GPIO33
+[SD] File-transfer SPI frequency: 4000000 Hz (card initialization: 400000 Hz)
+[SD] step=mount BEGIN (format-on-failure disabled)
+[ 10529][W][sd_diskio.cpp:547] ff_sd_initialize(): APP_OP_COND failed: 1
+[ 10535][E][sd_diskio.cpp:806] sdcard_mount(): f_mount failed: (3) The physical drive cannot work
+[SD] ERROR: SD.begin() could not mount the card.
+[BOOT] RTC/UTC and battery operation require separate validation.
+[TIME] UTC VALID 2026-10-09T02:34:55Z epoch_us=1791513295000007
+[STATE] INITIALIZING -> ERROR | microSD unavailable or write failed
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 11544 ms | heartbeat count: 1 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 12544 ms | heartbeat count: 2 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 13544 ms | heartbeat count: 3 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[TIME] UTC VALID 2026-10-09T02:34:58Z epoch_us=1791513298747347
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 14544 ms | heartbeat count: 4 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 15544 ms | heartbeat count: 5 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 16544 ms | heartbeat count: 6 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 17544 ms | heartbeat count: 7 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[SD] State: ERROR | startup_failure_step: mount
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION

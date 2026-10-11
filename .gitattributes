@@ -1,2 +1,9 @@
 *.pdf binary
 *.png binary
+*.jpg binary
+# Preserve original recording and serial-evidence bytes across laptop clones.
+*.CSV -text
+*.csv -text
+*.txt -text whitespace=-trailing-space
+# Verbatim historical export: keep original spacing and line endings.
+docs/chat-transcript-2026-10-07.md -text whitespace=-trailing-space,-blank-at-eof

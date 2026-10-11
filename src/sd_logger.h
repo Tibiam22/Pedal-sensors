@@ -8,6 +8,7 @@
 // Learn: headers, declarations, structs, const references, and source files.
 struct TelemetryRow {
   uint64_t timestampUs = 0;
+  uint64_t utcTimestampUs = 0;
   float accelX = 0.0f;
   float accelY = 0.0f;
   float accelZ = 0.0f;
@@ -23,6 +24,7 @@ struct TelemetryRow {
 
 bool initializeSdLogger();
 bool sdLoggerHealthy();
+const char *sdStartupFailureStep();
 bool sdSessionOpen();
 bool startSdSession();
 bool appendSdSample(const TelemetryRow &row);

@@ -1,0 +1,785 @@
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 134208 ms | heartbeat count: 124 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 135208 ms | heartbeat count: 125 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 136208 ms | heartbeat count: 126 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 137208 ms | heartbeat count: 127 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 138208 ms | heartbeat count: 128 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 139208 ms | heartbeat count: 129 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 140208 ms | heartbeat count: 130 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 141208 ms | heartbeat count: 131 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 142208 ms | heartbeat count: 132 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 143208 ms | heartbeat count: 133 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[TIME] UTC VALID 2026-10-11T06:50:18Z epoch_us=1791701418973386
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 144208 ms | heartbeat count: 134 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 145208 ms | heartbeat count: 135 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 146208 ms | heartbeat count: 136 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 147208 ms | heartbeat count: 137 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 148208 ms | heartbeat count: 138 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 149208 ms | heartbeat count: 139 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 150208 ms | heartbeat count: 140 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 151208 ms | heartbeat count: 141 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 152208 ms | heartbeat count: 142 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 153208 ms | heartbeat count: 143 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 154208 ms | heartbeat count: 144 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 155208 ms | heartbeat count: 145 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 156208 ms | heartbeat count: 146 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 157208 ms | heartbeat count: 147 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 158208 ms | heartbeat count: 148 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 159208 ms | heartbeat count: 149 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 160208 ms | heartbeat count: 150 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 161208 ms | heartbeat count: 151 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 162208 ms | heartbeat count: 152 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 163208 ms | heartbeat count: 153 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 164208 ms | heartbeat count: 154 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 165208 ms | heartbeat count: 155 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 166208 ms | heartbeat count: 156 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 167208 ms | heartbeat count: 157 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 168208 ms | heartbeat count: 158 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 169208 ms | heartbeat count: 159 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 170208 ms | heartbeat count: 160 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 171208 ms | heartbeat count: 161 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 172208 ms | heartbeat count: 162 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 173208 ms | heartbeat count: 163 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 174208 ms | heartbeat count: 164 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 175208 ms | heartbeat count: 165 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 176208 ms | heartbeat count: 166 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 177208 ms | heartbeat count: 167 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 178208 ms | heartbeat count: 168 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 179208 ms | heartbeat count: 169 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 180208 ms | heartbeat count: 170 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 181208 ms | heartbeat count: 171 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 182208 ms | heartbeat count: 172 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 183208 ms | heartbeat count: 173 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 184208 ms | heartbeat count: 174 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 185208 ms | heartbeat count: 175 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 186208 ms | heartbeat count: 176 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 187208 ms | heartbeat count: 177 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 188208 ms | heartbeat count: 178 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 189208 ms | heartbeat count: 179 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 190208 ms | heartbeat count: 180 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 191208 ms | heartbeat count: 181 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 192208 ms | heartbeat count: 182 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 193208 ms | heartbeat count: 183 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 194208 ms | heartbeat count: 184 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 195208 ms | heartbeat count: 185 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 196208 ms | heartbeat count: 186 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 197208 ms | heartbeat count: 187 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 198208 ms | heartbeat count: 188 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 199208 ms | heartbeat count: 189 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 200208 ms | heartbeat count: 190 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 201208 ms | heartbeat count: 191 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 202208 ms | heartbeat count: 192 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 203208 ms | heartbeat count: 193 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 204208 ms | heartbeat count: 194 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 205208 ms | heartbeat count: 195 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 206208 ms | heartbeat count: 196 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 207208 ms | heartbeat count: 197 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 208208 ms | heartbeat count: 198 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 209208 ms | heartbeat count: 199 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 210208 ms | heartbeat count: 200 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 211208 ms | heartbeat count: 201 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 212208 ms | heartbeat count: 202 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 213208 ms | heartbeat count: 203 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 214208 ms | heartbeat count: 204 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 215208 ms | heartbeat count: 205 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 216208 ms | heartbeat count: 206 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 217208 ms | heartbeat count: 207 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 218208 ms | heartbeat count: 208 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 219208 ms | heartbeat count: 209 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 220208 ms | heartbeat count: 210 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 221208 ms | heartbeat count: 211 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 222208 ms | heartbeat count: 212 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 223208 ms | heartbeat count: 213 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 224208 ms | heartbeat count: 214 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 225208 ms | heartbeat count: 215 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 226208 ms | heartbeat count: 216 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 227208 ms | heartbeat count: 217 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 228208 ms | heartbeat count: 218 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 229208 ms | heartbeat count: 219 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 230208 ms | heartbeat count: 220 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 231208 ms | heartbeat count: 221 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 232208 ms | heartbeat count: 222 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 233208 ms | heartbeat count: 223 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 234208 ms | heartbeat count: 224 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 235208 ms | heartbeat count: 225 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 236208 ms | heartbeat count: 226 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 237208 ms | heartbeat count: 227 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 238208 ms | heartbeat count: 228 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 239208 ms | heartbeat count: 229 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 240208 ms | heartbeat count: 230 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 241208 ms | heartbeat count: 231 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 242208 ms | heartbeat count: 232 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 243208 ms | heartbeat count: 233 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 244208 ms | heartbeat count: 234 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 245208 ms | heartbeat count: 235 | imu: ERROR
+[STATE] Current: ERROR
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION

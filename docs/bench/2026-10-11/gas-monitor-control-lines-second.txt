@@ -1,0 +1,137 @@
+[HOST] Serial capture: DTR=inactive RTS=inactive; no reset command sent
+[BOOT] Uptime: 97450 ms | heartbeat count: 87 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=97577 accel_mps2=6.484,2.184,6.848 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5548/3906/2989
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=98077 accel_mps2=6.551,2.211,6.875 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5580/3927/3007
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 98456 ms | heartbeat count: 88 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=98577 accel_mps2=6.523,2.191,6.875 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5612/3948/3024
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=99078 accel_mps2=6.504,2.211,6.836 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5644/3971/3040
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 99456 ms | heartbeat count: 89 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=99579 accel_mps2=6.539,2.184,6.887 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5676/3993/3057
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=100081 accel_mps2=6.504,2.191,6.883 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5708/4016/3073
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 100458 ms | heartbeat count: 90 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=100583 accel_mps2=6.551,2.203,6.879 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5740/4038/3089
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=101085 accel_mps2=6.465,2.176,6.824 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5772/4060/3107
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 101462 ms | heartbeat count: 91 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=101587 accel_mps2=6.559,2.191,6.871 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5804/4084/3123
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=102090 accel_mps2=6.504,2.223,6.852 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5835/4108/3141
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 102466 ms | heartbeat count: 92 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=102590 accel_mps2=6.523,2.203,6.852 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5867/4131/3157
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=103090 accel_mps2=6.504,2.184,6.867 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5899/4156/3173
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 103470 ms | heartbeat count: 93 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=103590 accel_mps2=6.559,2.223,6.883 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5931/4179/3191
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=104090 accel_mps2=6.465,2.191,6.828 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5963/4202/3208
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 104470 ms | heartbeat count: 94 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=104591 accel_mps2=6.531,2.211,6.848 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=5995/4226/3225
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=105095 accel_mps2=6.523,2.191,6.914 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6027/4248/3244
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 105470 ms | heartbeat count: 95 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=105598 accel_mps2=6.512,2.223,6.855 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6059/4272/3260
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=106109 accel_mps2=6.539,2.223,6.828 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6092/4295/3278
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 106471 ms | heartbeat count: 96 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=106611 accel_mps2=6.512,2.203,6.875 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6123/4317/3297
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=107117 accel_mps2=6.539,2.223,6.883 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6156/4340/3314
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[TIME] UTC VALID 2026-10-11T06:54:39Z epoch_us=1791701679085838
+[BOOT] Uptime: 107474 ms | heartbeat count: 97 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=107618 accel_mps2=6.465,2.191,6.840 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6187/4362/3333
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=108118 accel_mps2=6.551,2.211,6.875 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6219/4385/3350
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 108475 ms | heartbeat count: 98 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=108622 accel_mps2=6.551,2.211,6.895 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6252/4406/3369
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=109122 accel_mps2=6.504,2.211,6.848 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6284/4429/3386
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 109475 ms | heartbeat count: 99 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=109624 accel_mps2=6.531,2.191,6.855 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6316/4451/3404
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=110127 accel_mps2=6.492,2.184,6.828 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6348/4474/3420
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 110478 ms | heartbeat count: 100 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=110629 accel_mps2=6.578,2.211,6.906 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6380/4497/3436
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=111131 accel_mps2=6.437,2.270,6.840 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6411/4518/3455
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[BOOT] Uptime: 111479 ms | heartbeat count: 101 | imu: STREAMING
+[STATE] Current: CALIBRATING
+[CAL] State: INVALID
+[INPUT] cal14=HIGH record12=HIGH cal_stable=released held_ms=0 attempted=no
+[SD] State: READY
+[IMU] t_ms=111631 accel_mps2=6.512,2.184,6.824 gyro_rad_s=-0.004,-0.004,0.000 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6443/4541/3471
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION
+[IMU] t_ms=112131 accel_mps2=6.539,2.191,6.953 gyro_rad_s=-0.006,-0.004,0.002 quat_wxyz=0.922,0.146,-0.354,0.060 counts=6475/4563/3487
+[ANGLE] WAITING_FOR_BUTTON_CALIBRATION

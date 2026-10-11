@@ -1,0 +1,40 @@
+[IMU] t_ms=277756 accel_mps2=-0.602,-0.738,9.637 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.995,-0.039,0.027,0.082 counts=17022/11983/9187
+[ANGLE] candidate_xyz_deg=0.1,0.0,0.0 foot_angle_deg=-0.0 axis=Y status=PROVISIONAL calibration=VALID
+[BOOT] Uptime: 277848 ms | heartbeat count: 267 | imu: STREAMING
+[STATE] Current: READY
+[CAL] State: VALID
+[SD] State: READY
+[IMU] t_ms=278256 accel_mps2=-0.574,-0.691,9.586 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.995,-0.039,0.027,0.082 counts=17054/12004/9205
+[ANGLE] candidate_xyz_deg=0.0,0.0,0.0 foot_angle_deg=-0.0 axis=Y status=PROVISIONAL calibration=VALID
+[IMU] t_ms=278756 accel_mps2=-0.586,-0.699,9.668 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.995,-0.039,0.027,0.082 counts=17086/12025/9222
+[ANGLE] candidate_xyz_deg=0.1,0.0,0.0 foot_angle_deg=-0.0 axis=Y status=PROVISIONAL calibration=VALID
+[BOOT] Uptime: 278854 ms | heartbeat count: 268 | imu: STREAMING
+[STATE] Current: READY
+[CAL] State: VALID
+[SD] State: READY
+[IMU] t_ms=279256 accel_mps2=-0.594,-0.738,9.633 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.995,-0.039,0.027,0.082 counts=17118/12047/9237
+[ANGLE] candidate_xyz_deg=0.0,0.0,0.0 foot_angle_deg=-0.0 axis=Y status=PROVISIONAL calibration=VALID
+[IMU] t_ms=279756 accel_mps2=-0.602,-0.699,9.594 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.995,-0.039,0.027,0.082 counts=17150/12068/9254
+[ANGLE] candidate_xyz_deg=0.1,0.0,0.0 foot_angle_deg=-0.0 axis=Y status=PROVISIONAL calibration=VALID
+[BOOT] Uptime: 279856 ms | heartbeat count: 269 | imu: STREAMING
+[STATE] Current: READY
+[CAL] State: VALID
+[SD] State: READY
+[IMU] t_ms=280256 accel_mps2=-0.574,-0.699,9.652 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.995,-0.039,0.028,0.082 counts=17182/12092/9270
+[ANGLE] candidate_xyz_deg=0.1,0.0,0.0 foot_angle_deg=-0.0 axis=Y status=PROVISIONAL calibration=VALID
+[IMU] t_ms=280762 accel_mps2=-0.594,-0.719,9.629 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.995,-0.039,0.028,0.082 counts=17214/12114/9287
+[ANGLE] candidate_xyz_deg=0.1,0.1,0.0 foot_angle_deg=-0.1 axis=Y status=PROVISIONAL calibration=VALID
+[BOOT] Uptime: 280856 ms | heartbeat count: 270 | imu: STREAMING
+[STATE] Current: READY
+[CAL] State: VALID
+[SD] State: READY
+[IMU] t_ms=281263 accel_mps2=-0.594,-0.699,9.602 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.995,-0.039,0.028,0.082 counts=17246/12136/9305
+[ANGLE] candidate_xyz_deg=0.0,0.0,0.0 foot_angle_deg=-0.0 axis=Y status=PROVISIONAL calibration=VALID
+[IMU] t_ms=281763 accel_mps2=-0.566,-0.691,9.668 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.995,-0.039,0.027,0.082 counts=17278/12159/9323
+[ANGLE] candidate_xyz_deg=0.1,0.0,0.0 foot_angle_deg=-0.0 axis=Y status=PROVISIONAL calibration=VALID
+[BOOT] Uptime: 281856 ms | heartbeat count: 271 | imu: STREAMING
+[STATE] Current: READY
+[CAL] State: VALID
+[SD] State: READY
+[IMU] t_ms=282264 accel_mps2=-0.621,-0.738,9.637 gyro_rad_s=0.000,0.000,0.000 quat_wxyz=0.995,-0.039,0.027,0.082 counts=17310/12183/9340
+[ANGLE] candidate_xyz_deg=0.1,0.0,0.0 foot_angle_deg=-0.0 axis=Y status=PROVISIONAL calibration=VALID
