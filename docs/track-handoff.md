@@ -4,7 +4,7 @@
 
 This is the entire current project checkout: firmware, PlatformIO configuration,
 wiring photos/notes, serial evidence, CSV backups, validation tools and learning
-documents. GitHub repository: https://github.com/Tibiam25/Pedal-sensors (private).
+documents. GitHub repository: https://github.com/Tibiam22/Pedal-sensors (private).
 Temporary PDF extraction files, build products and Python caches are excluded.
 Historical transcript attachment links may reference the original PC; the
 current wiring photos and CSV evidence under `docs/bench/` are included.
@@ -35,7 +35,7 @@ private repository, then run the following in PowerShell. Git may open the
 GitHub sign-in flow; use that rather than embedding a password/token in a URL.
 
 ```powershell
-git clone https://github.com/Tibiam25/Pedal-sensors.git
+git clone https://github.com/Tibiam22/Pedal-sensors.git
 cd Pedal-sensors
 py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
